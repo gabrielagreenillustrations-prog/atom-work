@@ -3,7 +3,7 @@
 Este archivo existe para abrir una conversación nueva con Claude sin volver a explicar
 nada. **Copiá el bloque de abajo y pegalo tal cual.**
 
-Última actualización: **2026-10-20**
+Última actualización: **2026-12-07**
 
 Para migrar un módulo nuevo al DS (handoff en Figma + FRD), el prompt está en
 [`formas-de-trabajo/prompt-migracion-a-ds.md`](formas-de-trabajo/prompt-migracion-a-ds.md).
@@ -26,6 +26,17 @@ Para migrar un módulo nuevo al DS (handoff en Figma + FRD), el prompt está en
 ---
 
 ## Dónde quedamos
+
+### Flujos no conversacionales (2026-12-07)
+
+Iniciativa de Flowbuilder más allá de las conversaciones. Estado en
+[`modulos/automatizaciones/flujos-no-conversacionales.md`](modulos/automatizaciones/flujos-no-conversacionales.md),
+decisiones 0142–0146 y sesión en `historial/2026-12-07-flujos-no-conversacionales.md`. Quedó: handoff de las
+tres propuestas armado por plugin local (pages «Handoff - Propuesta N»), user flow de FigJam ordenado, mensaje
+para producto y los tres estudios de Maze actualizados. Falta: confirmar con el equipo la 0145 y los puntos de
+«Sin decidir», y no editar las pages de prototipo mientras corre la prueba.
+
+### Adopción del DS 1.0
 
 Estoy haciendo el **handoff de adopción del Design System 1.0** en dos módulos:
 Campañas (Resultados y Listas) y Automatizaciones (Gestión de flujos e Historial).

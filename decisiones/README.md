@@ -77,7 +77,7 @@ el campo **Componente**; se suma su fila en «Por número» y su lugar en «Por 
 
 #### ❖ atom-tooltip
 
-**Ver también:** [0044](04-organismos/atom-sidepanel-metricas/0044-tooltip-codigo-de-error.md) (código de error en el side panel de métricas)  
+**Ver también:** [0044](04-organismos/atom-sidepanel-metricas/0044-tooltip-codigo-de-error.md) (código de error en el side panel de métricas), [0145](05-paginas/flujos-no-conversacionales/0145-paleta-con-candado-y-tooltip.md) (tooltip rich de los ítems con candado de la paleta de Flow Builder)  
 
 ### Moléculas
 
@@ -285,6 +285,18 @@ Vigentes en [Métricas](#métricas--regla-vigente-sistemametricasmd): [0063](05-
 | [0073](05-paginas/historial-de-conversaciones/0073-historial-canal-con-menu-y-telefono-con-copiar.md) | Canal vuelve al ícono con menú; Teléfono con `copy` en hover y tooltip «Copiar» |
 
 **Ver también:** [0031](04-organismos/atom-data-table/0031-historial-tablas-sticky-new.md) (tablas), [0072](04-organismos/atom-data-table/0072-numero-copiable-en-tablas.md) (copiar en Canal y Teléfono)  
+
+#### Flujos no conversacionales · regla vigente: [modulos/automatizaciones/flujos-no-conversacionales.md](../modulos/automatizaciones/flujos-no-conversacionales.md)
+
+| # | Decisión |
+|---|---|
+| [0142](05-paginas/flujos-no-conversacionales/0142-ubicacion-por-cliente-no-por-canal.md) | Cada flujo se ubica según si trabaja sobre un cliente, no según si tiene canal |
+| [0143](05-paginas/flujos-no-conversacionales/0143-pregunta-previa-al-crear-un-flujo-con-cliente.md) | Crear un flujo con cliente pregunta primero «¿Qué quieres que haga este flujo?» |
+| [0144](05-paginas/flujos-no-conversacionales/0144-nodo-de-inicio-como-produccion.md) | El nodo de inicio de cada disparador es igual al de producción |
+| [0145](05-paginas/flujos-no-conversacionales/0145-paleta-con-candado-y-tooltip.md) | La paleta bloquea con candado y tooltip lo que no aplica (excepción a la 0053) · propuesta, por validar con el equipo |
+| [0146](05-paginas/flujos-no-conversacionales/0146-paletas-solo-con-componentes-reales.md) | Paletas solo con componentes reales, «Fin de flujo» y «cliente» |
+
+**Ver también:** [0053](03-moleculas/atom-dropdown-menu/0053-acciones-no-disponibles-se-ocultan.md) y [0115](05-paginas/categorias/0115-inactivar-en-uso-deshabilitado-con-tooltip.md) (acciones no disponibles y su excepción)  
 
 #### Etiquetas · `/settings/tags`
 
@@ -520,6 +532,11 @@ Vigentes en [Métricas](#métricas--regla-vigente-sistemametricasmd): [0063](05-
 | [0139](05-paginas/crear-campana/0139-validaciones-al-enviar-solo-salir-sin-guardar.md) | Crear campaña: de las validaciones al enviar queda solo «Salir sin guardar» | vigente | 2026-10-19 |
 | [0140](05-paginas/crear-campana/0140-errores-se-requiere-y-requerido-en-hora.md) | Crear campaña: errores «Se requiere…», salvo Hora y Minuto con «Requerido» | vigente | 2026-10-19 |
 | [0141](05-paginas/crear-campana/0141-flujo-elegido-muestra-su-plantilla.md) | Crear campaña: con un flujo elegido, la vista previa muestra su plantilla | vigente | 2026-10-19 |
+| [0142](05-paginas/flujos-no-conversacionales/0142-ubicacion-por-cliente-no-por-canal.md) | Flujos no conversacionales: cada flujo se ubica según si trabaja sobre un cliente, no según si tiene canal | vigente | 2026-12-07 |
+| [0143](05-paginas/flujos-no-conversacionales/0143-pregunta-previa-al-crear-un-flujo-con-cliente.md) | Flujos no conversacionales: crear un flujo con cliente pregunta primero «¿Qué quieres que haga este flujo?» | vigente | 2026-12-07 |
+| [0144](05-paginas/flujos-no-conversacionales/0144-nodo-de-inicio-como-produccion.md) | Flujos no conversacionales: el nodo de inicio de cada disparador es igual al de producción | vigente | 2026-12-07 |
+| [0145](05-paginas/flujos-no-conversacionales/0145-paleta-con-candado-y-tooltip.md) | Flujos no conversacionales: la paleta bloquea con candado y tooltip lo que no aplica (excepción a la 0053) | propuesta, por validar | 2026-12-07 |
+| [0146](05-paginas/flujos-no-conversacionales/0146-paletas-solo-con-componentes-reales.md) | Flujos no conversacionales: paletas solo con componentes reales, «Fin de flujo» y «cliente» | vigente | 2026-12-07 |
 
 ## Formato
 
